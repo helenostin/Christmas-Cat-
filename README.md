@@ -1,12 +1,16 @@
-# 🎄 Christmas Cat & Tree
+🎄 Christmas Cat & Tree
 
-A cozy pixel-art holiday animation featuring an animated cat, twinkling Christmas tree lights, snowfall outside the window, and festive sound effects — built with **p5.js**.
+A small cozy pixel-art scene made for the holiday mood. Just a cat sitting by the tree, watching the snow outside while the fairy lights blink and music plays.
 
-## ✨ Features
-- Hand-crafted pixel art scene with a blinking cat, glowing fairy lights, and falling snow
-- Interactive festive audio powered by `p5.sound`
-- Runs directly in any desktop or mobile browser
+👉 Open the animation in your browser
 
-## 🛠 Built With
-- JavaScript
-- [p5.js](https://p5js.org)
+What's inside
+
+• Pixel-art room, snowy window, and a tree with glowing lights
+• A cat that blinks and hangs out in the warmth
+• Holiday sound effects running on p5.sound (tap/click on the page if your browser blocks autoplay audio)
+
+Tools used
+
+• JavaScript & p5.js
+Made with good vibes and winter aesthetics.
