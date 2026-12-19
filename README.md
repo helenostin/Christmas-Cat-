@@ -2,7 +2,7 @@
 
 A small cozy pixel-art scene made for the holiday mood. Just a cat sitting by the tree, watching the snow outside while the fairy lights blink and music plays.
 
-👉 Open the animation in your browser
+👉 [Open the animation in your browser](https://helenostin.github.io/Christmas-Cat-/)
 
 What's inside
 
